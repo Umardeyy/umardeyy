@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Muhammad Umar Khan 👋
 
-<!--
-**Umardeyy/umardeyy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Engineer | Machine Learning | Deep Learning | Computer Vision | NLP
 
-Here are some ideas to get you started:
+## 🚀 Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+- TensorFlow
+- PyTorch
+- OpenCV
+- Scikit-Learn
+- Pandas
+- NumPy
+- SQL
+
+## Featured Projects
+
+🏗️ AI Construction Mixture Prediction
+
+👁️ Plastic Defect Detection
+
+🤖 RAG Chatbot
+
+📊 Machine Learning Models
+
+## Contact 
+
+LinkedIn www.linkedin.com/in/muhammad-umar-khan-860017282
+
+Email khanumar2863@gmail.com
+
